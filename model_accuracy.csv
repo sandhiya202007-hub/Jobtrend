@@ -1,0 +1,16 @@
+industry,model,MAE,RMSE
+Finance,Prophet,2104,2304
+Finance,ARIMA,916,1074
+Finance,Average,835,918
+Healthcare,Prophet,362,427
+Healthcare,ARIMA,226,266
+Healthcare,Average,234,312
+IT,Prophet,247,301
+IT,ARIMA,229,297
+IT,Average,194,271
+Manufacturing,Prophet,71,87
+Manufacturing,ARIMA,88,104
+Manufacturing,Average,144,162
+Marketing,Prophet,1316,1480
+Marketing,ARIMA,741,908
+Marketing,Average,415,547
